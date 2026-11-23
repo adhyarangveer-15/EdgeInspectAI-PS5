@@ -1,0 +1,7667 @@
+[
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_large",
+  "key": "bottle/test/broken_large/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_large",
+  "key": "bottle/test/broken_large/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_large",
+  "key": "bottle/test/broken_large/003.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_large",
+  "key": "bottle/test/broken_large/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_large",
+  "key": "bottle/test/broken_large/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_large",
+  "key": "bottle/test/broken_large/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_large",
+  "key": "bottle/test/broken_large/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_large",
+  "key": "bottle/test/broken_large/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_large",
+  "key": "bottle/test/broken_large/009.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_large",
+  "key": "bottle/test/broken_large/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_large",
+  "key": "bottle/test/broken_large/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_large",
+  "key": "bottle/test/broken_large/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_large",
+  "key": "bottle/test/broken_large/014.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_large",
+  "key": "bottle/test/broken_large/017.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_small",
+  "key": "bottle/test/broken_small/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_small",
+  "key": "bottle/test/broken_small/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_small",
+  "key": "bottle/test/broken_small/004.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_small",
+  "key": "bottle/test/broken_small/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_small",
+  "key": "bottle/test/broken_small/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_small",
+  "key": "bottle/test/broken_small/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_small",
+  "key": "bottle/test/broken_small/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_small",
+  "key": "bottle/test/broken_small/011.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_small",
+  "key": "bottle/test/broken_small/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_small",
+  "key": "bottle/test/broken_small/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_small",
+  "key": "bottle/test/broken_small/015.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_small",
+  "key": "bottle/test/broken_small/017.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_small",
+  "key": "bottle/test/broken_small/019.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "broken_small",
+  "key": "bottle/test/broken_small/021.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "contamination",
+  "key": "bottle/test/contamination/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "contamination",
+  "key": "bottle/test/contamination/001.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "contamination",
+  "key": "bottle/test/contamination/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "contamination",
+  "key": "bottle/test/contamination/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "contamination",
+  "key": "bottle/test/contamination/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "contamination",
+  "key": "bottle/test/contamination/007.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "contamination",
+  "key": "bottle/test/contamination/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "contamination",
+  "key": "bottle/test/contamination/012.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "contamination",
+  "key": "bottle/test/contamination/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "contamination",
+  "key": "bottle/test/contamination/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "contamination",
+  "key": "bottle/test/contamination/016.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "contamination",
+  "key": "bottle/test/contamination/017.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "contamination",
+  "key": "bottle/test/contamination/018.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "contamination",
+  "key": "bottle/test/contamination/020.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/test/good/000.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/test/good/001.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/test/good/003.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/test/good/004.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/test/good/006.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/test/good/007.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/test/good/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/test/good/009.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/test/good/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/test/good/011.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/test/good/012.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/test/good/014.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/test/good/017.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/test/good/018.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/021.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/022.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/032.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/048.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/057.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/085.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/089.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/090.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/091.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/098.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/125.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/135.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/152.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/154.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/161.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "bottle",
+  "kind": "good",
+  "key": "bottle/train/good/178.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "crack",
+  "key": "capsule/test/crack/001.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "crack",
+  "key": "capsule/test/crack/002.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "crack",
+  "key": "capsule/test/crack/003.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "crack",
+  "key": "capsule/test/crack/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "crack",
+  "key": "capsule/test/crack/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "crack",
+  "key": "capsule/test/crack/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "crack",
+  "key": "capsule/test/crack/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "crack",
+  "key": "capsule/test/crack/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "crack",
+  "key": "capsule/test/crack/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "crack",
+  "key": "capsule/test/crack/015.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "crack",
+  "key": "capsule/test/crack/016.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "crack",
+  "key": "capsule/test/crack/018.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "crack",
+  "key": "capsule/test/crack/019.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "crack",
+  "key": "capsule/test/crack/022.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "faulty_imprint",
+  "key": "capsule/test/faulty_imprint/003.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "faulty_imprint",
+  "key": "capsule/test/faulty_imprint/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "faulty_imprint",
+  "key": "capsule/test/faulty_imprint/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "faulty_imprint",
+  "key": "capsule/test/faulty_imprint/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "faulty_imprint",
+  "key": "capsule/test/faulty_imprint/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "faulty_imprint",
+  "key": "capsule/test/faulty_imprint/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "faulty_imprint",
+  "key": "capsule/test/faulty_imprint/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "faulty_imprint",
+  "key": "capsule/test/faulty_imprint/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "faulty_imprint",
+  "key": "capsule/test/faulty_imprint/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "faulty_imprint",
+  "key": "capsule/test/faulty_imprint/015.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "faulty_imprint",
+  "key": "capsule/test/faulty_imprint/016.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "faulty_imprint",
+  "key": "capsule/test/faulty_imprint/017.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "faulty_imprint",
+  "key": "capsule/test/faulty_imprint/019.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "faulty_imprint",
+  "key": "capsule/test/faulty_imprint/020.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/test/good/000.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/test/good/003.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/test/good/004.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/test/good/006.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/test/good/007.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/test/good/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/test/good/009.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/test/good/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/test/good/012.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/test/good/013.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/test/good/014.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/test/good/016.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/test/good/021.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/test/good/022.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "poke",
+  "key": "capsule/test/poke/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "poke",
+  "key": "capsule/test/poke/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "poke",
+  "key": "capsule/test/poke/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "poke",
+  "key": "capsule/test/poke/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "poke",
+  "key": "capsule/test/poke/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "poke",
+  "key": "capsule/test/poke/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "poke",
+  "key": "capsule/test/poke/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "poke",
+  "key": "capsule/test/poke/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "poke",
+  "key": "capsule/test/poke/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "poke",
+  "key": "capsule/test/poke/012.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "poke",
+  "key": "capsule/test/poke/013.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "poke",
+  "key": "capsule/test/poke/015.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "poke",
+  "key": "capsule/test/poke/016.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "poke",
+  "key": "capsule/test/poke/019.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "scratch",
+  "key": "capsule/test/scratch/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "scratch",
+  "key": "capsule/test/scratch/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "scratch",
+  "key": "capsule/test/scratch/004.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "scratch",
+  "key": "capsule/test/scratch/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "scratch",
+  "key": "capsule/test/scratch/007.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "scratch",
+  "key": "capsule/test/scratch/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "scratch",
+  "key": "capsule/test/scratch/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "scratch",
+  "key": "capsule/test/scratch/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "scratch",
+  "key": "capsule/test/scratch/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "scratch",
+  "key": "capsule/test/scratch/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "scratch",
+  "key": "capsule/test/scratch/017.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "scratch",
+  "key": "capsule/test/scratch/019.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "scratch",
+  "key": "capsule/test/scratch/021.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "scratch",
+  "key": "capsule/test/scratch/022.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "squeeze",
+  "key": "capsule/test/squeeze/001.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "squeeze",
+  "key": "capsule/test/squeeze/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "squeeze",
+  "key": "capsule/test/squeeze/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "squeeze",
+  "key": "capsule/test/squeeze/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "squeeze",
+  "key": "capsule/test/squeeze/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "squeeze",
+  "key": "capsule/test/squeeze/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "squeeze",
+  "key": "capsule/test/squeeze/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "squeeze",
+  "key": "capsule/test/squeeze/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "squeeze",
+  "key": "capsule/test/squeeze/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "squeeze",
+  "key": "capsule/test/squeeze/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "squeeze",
+  "key": "capsule/test/squeeze/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "squeeze",
+  "key": "capsule/test/squeeze/016.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "squeeze",
+  "key": "capsule/test/squeeze/017.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "squeeze",
+  "key": "capsule/test/squeeze/018.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/027.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/042.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/054.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/065.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/069.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/084.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/086.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/095.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/096.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/100.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/132.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/146.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/150.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/170.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/194.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "capsule",
+  "kind": "good",
+  "key": "capsule/train/good/211.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "color",
+  "key": "carpet/test/color/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "color",
+  "key": "carpet/test/color/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "color",
+  "key": "carpet/test/color/003.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "color",
+  "key": "carpet/test/color/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "color",
+  "key": "carpet/test/color/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "color",
+  "key": "carpet/test/color/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "color",
+  "key": "carpet/test/color/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "color",
+  "key": "carpet/test/color/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "color",
+  "key": "carpet/test/color/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "color",
+  "key": "carpet/test/color/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "color",
+  "key": "carpet/test/color/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "color",
+  "key": "carpet/test/color/013.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "color",
+  "key": "carpet/test/color/016.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "color",
+  "key": "carpet/test/color/017.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "cut",
+  "key": "carpet/test/cut/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "cut",
+  "key": "carpet/test/cut/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "cut",
+  "key": "carpet/test/cut/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "cut",
+  "key": "carpet/test/cut/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "cut",
+  "key": "carpet/test/cut/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "cut",
+  "key": "carpet/test/cut/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "cut",
+  "key": "carpet/test/cut/007.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "cut",
+  "key": "carpet/test/cut/009.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "cut",
+  "key": "carpet/test/cut/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "cut",
+  "key": "carpet/test/cut/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "cut",
+  "key": "carpet/test/cut/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "cut",
+  "key": "carpet/test/cut/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "cut",
+  "key": "carpet/test/cut/015.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "cut",
+  "key": "carpet/test/cut/016.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/test/good/001.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/test/good/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/test/good/006.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/test/good/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/test/good/011.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/test/good/013.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/test/good/018.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/test/good/019.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/test/good/020.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/test/good/021.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/test/good/022.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/test/good/024.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/test/good/026.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/test/good/027.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "hole",
+  "key": "carpet/test/hole/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "hole",
+  "key": "carpet/test/hole/001.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "hole",
+  "key": "carpet/test/hole/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "hole",
+  "key": "carpet/test/hole/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "hole",
+  "key": "carpet/test/hole/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "hole",
+  "key": "carpet/test/hole/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "hole",
+  "key": "carpet/test/hole/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "hole",
+  "key": "carpet/test/hole/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "hole",
+  "key": "carpet/test/hole/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "hole",
+  "key": "carpet/test/hole/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "hole",
+  "key": "carpet/test/hole/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "hole",
+  "key": "carpet/test/hole/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "hole",
+  "key": "carpet/test/hole/015.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "hole",
+  "key": "carpet/test/hole/016.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "metal_contamination",
+  "key": "carpet/test/metal_contamination/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "metal_contamination",
+  "key": "carpet/test/metal_contamination/001.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "metal_contamination",
+  "key": "carpet/test/metal_contamination/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "metal_contamination",
+  "key": "carpet/test/metal_contamination/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "metal_contamination",
+  "key": "carpet/test/metal_contamination/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "metal_contamination",
+  "key": "carpet/test/metal_contamination/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "metal_contamination",
+  "key": "carpet/test/metal_contamination/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "metal_contamination",
+  "key": "carpet/test/metal_contamination/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "metal_contamination",
+  "key": "carpet/test/metal_contamination/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "metal_contamination",
+  "key": "carpet/test/metal_contamination/011.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "metal_contamination",
+  "key": "carpet/test/metal_contamination/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "metal_contamination",
+  "key": "carpet/test/metal_contamination/014.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "metal_contamination",
+  "key": "carpet/test/metal_contamination/015.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "metal_contamination",
+  "key": "carpet/test/metal_contamination/016.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "thread",
+  "key": "carpet/test/thread/000.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "thread",
+  "key": "carpet/test/thread/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "thread",
+  "key": "carpet/test/thread/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "thread",
+  "key": "carpet/test/thread/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "thread",
+  "key": "carpet/test/thread/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "thread",
+  "key": "carpet/test/thread/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "thread",
+  "key": "carpet/test/thread/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "thread",
+  "key": "carpet/test/thread/012.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "thread",
+  "key": "carpet/test/thread/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "thread",
+  "key": "carpet/test/thread/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "thread",
+  "key": "carpet/test/thread/015.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "thread",
+  "key": "carpet/test/thread/016.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "thread",
+  "key": "carpet/test/thread/017.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "thread",
+  "key": "carpet/test/thread/018.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/020.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/045.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/051.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/059.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/079.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/095.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/103.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/114.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/123.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/144.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/170.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/209.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/227.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/234.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/259.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "carpet",
+  "kind": "good",
+  "key": "carpet/train/good/269.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "bent",
+  "key": "grid/test/bent/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "bent",
+  "key": "grid/test/bent/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "bent",
+  "key": "grid/test/bent/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "bent",
+  "key": "grid/test/bent/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "bent",
+  "key": "grid/test/bent/004.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "bent",
+  "key": "grid/test/bent/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "bent",
+  "key": "grid/test/bent/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "bent",
+  "key": "grid/test/bent/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "bent",
+  "key": "grid/test/bent/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "bent",
+  "key": "grid/test/bent/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "bent",
+  "key": "grid/test/bent/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "bent",
+  "key": "grid/test/bent/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "broken",
+  "key": "grid/test/broken/000.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "broken",
+  "key": "grid/test/broken/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "broken",
+  "key": "grid/test/broken/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "broken",
+  "key": "grid/test/broken/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "broken",
+  "key": "grid/test/broken/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "broken",
+  "key": "grid/test/broken/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "broken",
+  "key": "grid/test/broken/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "broken",
+  "key": "grid/test/broken/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "broken",
+  "key": "grid/test/broken/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "broken",
+  "key": "grid/test/broken/009.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "broken",
+  "key": "grid/test/broken/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "broken",
+  "key": "grid/test/broken/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "glue",
+  "key": "grid/test/glue/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "glue",
+  "key": "grid/test/glue/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "glue",
+  "key": "grid/test/glue/002.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "glue",
+  "key": "grid/test/glue/003.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "glue",
+  "key": "grid/test/glue/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "glue",
+  "key": "grid/test/glue/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "glue",
+  "key": "grid/test/glue/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "glue",
+  "key": "grid/test/glue/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "glue",
+  "key": "grid/test/glue/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "glue",
+  "key": "grid/test/glue/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "glue",
+  "key": "grid/test/glue/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/test/good/000.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/test/good/001.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/test/good/002.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/test/good/003.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/test/good/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/test/good/006.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/test/good/007.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/test/good/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/test/good/011.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/test/good/012.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/test/good/015.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/test/good/016.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/test/good/018.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/test/good/020.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "metal_contamination",
+  "key": "grid/test/metal_contamination/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "metal_contamination",
+  "key": "grid/test/metal_contamination/001.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "metal_contamination",
+  "key": "grid/test/metal_contamination/002.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "metal_contamination",
+  "key": "grid/test/metal_contamination/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "metal_contamination",
+  "key": "grid/test/metal_contamination/004.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "metal_contamination",
+  "key": "grid/test/metal_contamination/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "metal_contamination",
+  "key": "grid/test/metal_contamination/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "metal_contamination",
+  "key": "grid/test/metal_contamination/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "metal_contamination",
+  "key": "grid/test/metal_contamination/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "metal_contamination",
+  "key": "grid/test/metal_contamination/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "metal_contamination",
+  "key": "grid/test/metal_contamination/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "thread",
+  "key": "grid/test/thread/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "thread",
+  "key": "grid/test/thread/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "thread",
+  "key": "grid/test/thread/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "thread",
+  "key": "grid/test/thread/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "thread",
+  "key": "grid/test/thread/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "thread",
+  "key": "grid/test/thread/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "thread",
+  "key": "grid/test/thread/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "thread",
+  "key": "grid/test/thread/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "thread",
+  "key": "grid/test/thread/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "thread",
+  "key": "grid/test/thread/009.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "thread",
+  "key": "grid/test/thread/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/055.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/092.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/096.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/098.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/129.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/147.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/150.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/169.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/175.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/189.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/213.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/229.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/245.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/253.png",
+  "subset": "train"
+ },
+ {
+  "domain": "textile",
+  "category": "grid",
+  "kind": "good",
+  "key": "grid/train/good/255.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "bent",
+  "key": "metal_nut/test/bent/001.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "bent",
+  "key": "metal_nut/test/bent/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "bent",
+  "key": "metal_nut/test/bent/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "bent",
+  "key": "metal_nut/test/bent/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "bent",
+  "key": "metal_nut/test/bent/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "bent",
+  "key": "metal_nut/test/bent/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "bent",
+  "key": "metal_nut/test/bent/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "bent",
+  "key": "metal_nut/test/bent/013.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "bent",
+  "key": "metal_nut/test/bent/015.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "bent",
+  "key": "metal_nut/test/bent/017.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "bent",
+  "key": "metal_nut/test/bent/018.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "bent",
+  "key": "metal_nut/test/bent/020.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "bent",
+  "key": "metal_nut/test/bent/022.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "bent",
+  "key": "metal_nut/test/bent/023.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "color",
+  "key": "metal_nut/test/color/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "color",
+  "key": "metal_nut/test/color/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "color",
+  "key": "metal_nut/test/color/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "color",
+  "key": "metal_nut/test/color/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "color",
+  "key": "metal_nut/test/color/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "color",
+  "key": "metal_nut/test/color/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "color",
+  "key": "metal_nut/test/color/009.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "color",
+  "key": "metal_nut/test/color/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "color",
+  "key": "metal_nut/test/color/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "color",
+  "key": "metal_nut/test/color/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "color",
+  "key": "metal_nut/test/color/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "color",
+  "key": "metal_nut/test/color/016.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "color",
+  "key": "metal_nut/test/color/017.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "color",
+  "key": "metal_nut/test/color/021.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "flip",
+  "key": "metal_nut/test/flip/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "flip",
+  "key": "metal_nut/test/flip/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "flip",
+  "key": "metal_nut/test/flip/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "flip",
+  "key": "metal_nut/test/flip/004.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "flip",
+  "key": "metal_nut/test/flip/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "flip",
+  "key": "metal_nut/test/flip/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "flip",
+  "key": "metal_nut/test/flip/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "flip",
+  "key": "metal_nut/test/flip/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "flip",
+  "key": "metal_nut/test/flip/015.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "flip",
+  "key": "metal_nut/test/flip/018.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "flip",
+  "key": "metal_nut/test/flip/019.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "flip",
+  "key": "metal_nut/test/flip/020.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "flip",
+  "key": "metal_nut/test/flip/021.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "flip",
+  "key": "metal_nut/test/flip/022.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/test/good/000.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/test/good/002.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/test/good/003.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/test/good/004.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/test/good/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/test/good/006.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/test/good/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/test/good/009.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/test/good/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/test/good/015.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/test/good/016.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/test/good/017.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/test/good/020.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/test/good/021.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "scratch",
+  "key": "metal_nut/test/scratch/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "scratch",
+  "key": "metal_nut/test/scratch/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "scratch",
+  "key": "metal_nut/test/scratch/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "scratch",
+  "key": "metal_nut/test/scratch/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "scratch",
+  "key": "metal_nut/test/scratch/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "scratch",
+  "key": "metal_nut/test/scratch/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "scratch",
+  "key": "metal_nut/test/scratch/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "scratch",
+  "key": "metal_nut/test/scratch/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "scratch",
+  "key": "metal_nut/test/scratch/015.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "scratch",
+  "key": "metal_nut/test/scratch/016.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "scratch",
+  "key": "metal_nut/test/scratch/017.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "scratch",
+  "key": "metal_nut/test/scratch/018.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "scratch",
+  "key": "metal_nut/test/scratch/020.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "scratch",
+  "key": "metal_nut/test/scratch/021.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/031.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/057.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/065.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/075.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/114.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/120.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/129.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/146.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/158.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/160.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/161.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/163.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/165.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/197.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "metal_nut",
+  "kind": "good",
+  "key": "metal_nut/train/good/204.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "color",
+  "key": "pill/test/color/000.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "color",
+  "key": "pill/test/color/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "color",
+  "key": "pill/test/color/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "color",
+  "key": "pill/test/color/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "color",
+  "key": "pill/test/color/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "color",
+  "key": "pill/test/color/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "color",
+  "key": "pill/test/color/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "color",
+  "key": "pill/test/color/017.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "color",
+  "key": "pill/test/color/018.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "color",
+  "key": "pill/test/color/019.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "color",
+  "key": "pill/test/color/020.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "color",
+  "key": "pill/test/color/022.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "color",
+  "key": "pill/test/color/023.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "color",
+  "key": "pill/test/color/024.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "combined",
+  "key": "pill/test/combined/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "combined",
+  "key": "pill/test/combined/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "combined",
+  "key": "pill/test/combined/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "combined",
+  "key": "pill/test/combined/004.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "combined",
+  "key": "pill/test/combined/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "combined",
+  "key": "pill/test/combined/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "combined",
+  "key": "pill/test/combined/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "combined",
+  "key": "pill/test/combined/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "combined",
+  "key": "pill/test/combined/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "combined",
+  "key": "pill/test/combined/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "combined",
+  "key": "pill/test/combined/012.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "combined",
+  "key": "pill/test/combined/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "combined",
+  "key": "pill/test/combined/015.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "combined",
+  "key": "pill/test/combined/016.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "contamination",
+  "key": "pill/test/contamination/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "contamination",
+  "key": "pill/test/contamination/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "contamination",
+  "key": "pill/test/contamination/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "contamination",
+  "key": "pill/test/contamination/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "contamination",
+  "key": "pill/test/contamination/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "contamination",
+  "key": "pill/test/contamination/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "contamination",
+  "key": "pill/test/contamination/011.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "contamination",
+  "key": "pill/test/contamination/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "contamination",
+  "key": "pill/test/contamination/015.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "contamination",
+  "key": "pill/test/contamination/016.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "contamination",
+  "key": "pill/test/contamination/017.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "contamination",
+  "key": "pill/test/contamination/018.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "contamination",
+  "key": "pill/test/contamination/019.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "contamination",
+  "key": "pill/test/contamination/020.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "crack",
+  "key": "pill/test/crack/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "crack",
+  "key": "pill/test/crack/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "crack",
+  "key": "pill/test/crack/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "crack",
+  "key": "pill/test/crack/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "crack",
+  "key": "pill/test/crack/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "crack",
+  "key": "pill/test/crack/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "crack",
+  "key": "pill/test/crack/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "crack",
+  "key": "pill/test/crack/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "crack",
+  "key": "pill/test/crack/016.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "crack",
+  "key": "pill/test/crack/018.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "crack",
+  "key": "pill/test/crack/019.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "crack",
+  "key": "pill/test/crack/020.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "crack",
+  "key": "pill/test/crack/022.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "crack",
+  "key": "pill/test/crack/025.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "faulty_imprint",
+  "key": "pill/test/faulty_imprint/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "faulty_imprint",
+  "key": "pill/test/faulty_imprint/002.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "faulty_imprint",
+  "key": "pill/test/faulty_imprint/004.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "faulty_imprint",
+  "key": "pill/test/faulty_imprint/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "faulty_imprint",
+  "key": "pill/test/faulty_imprint/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "faulty_imprint",
+  "key": "pill/test/faulty_imprint/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "faulty_imprint",
+  "key": "pill/test/faulty_imprint/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "faulty_imprint",
+  "key": "pill/test/faulty_imprint/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "faulty_imprint",
+  "key": "pill/test/faulty_imprint/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "faulty_imprint",
+  "key": "pill/test/faulty_imprint/012.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "faulty_imprint",
+  "key": "pill/test/faulty_imprint/013.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "faulty_imprint",
+  "key": "pill/test/faulty_imprint/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "faulty_imprint",
+  "key": "pill/test/faulty_imprint/015.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "faulty_imprint",
+  "key": "pill/test/faulty_imprint/017.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/test/good/001.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/test/good/002.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/test/good/004.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/test/good/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/test/good/006.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/test/good/007.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/test/good/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/test/good/013.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/test/good/014.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/test/good/017.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/test/good/021.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/test/good/022.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/test/good/023.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/test/good/024.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "pill_type",
+  "key": "pill/test/pill_type/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "pill_type",
+  "key": "pill/test/pill_type/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "pill_type",
+  "key": "pill/test/pill_type/002.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "pill_type",
+  "key": "pill/test/pill_type/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "pill_type",
+  "key": "pill/test/pill_type/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "pill_type",
+  "key": "pill/test/pill_type/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "pill_type",
+  "key": "pill/test/pill_type/006.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "pill_type",
+  "key": "pill/test/pill_type/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "pill_type",
+  "key": "pill/test/pill_type/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "scratch",
+  "key": "pill/test/scratch/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "scratch",
+  "key": "pill/test/scratch/002.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "scratch",
+  "key": "pill/test/scratch/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "scratch",
+  "key": "pill/test/scratch/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "scratch",
+  "key": "pill/test/scratch/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "scratch",
+  "key": "pill/test/scratch/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "scratch",
+  "key": "pill/test/scratch/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "scratch",
+  "key": "pill/test/scratch/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "scratch",
+  "key": "pill/test/scratch/015.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "scratch",
+  "key": "pill/test/scratch/016.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "scratch",
+  "key": "pill/test/scratch/017.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "scratch",
+  "key": "pill/test/scratch/021.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "scratch",
+  "key": "pill/test/scratch/022.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "scratch",
+  "key": "pill/test/scratch/023.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/025.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/103.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/120.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/126.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/128.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/149.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/172.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/193.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/196.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/203.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/223.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/225.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/251.png",
+  "subset": "train"
+ },
+ {
+  "domain": "pharma",
+  "category": "pill",
+  "kind": "good",
+  "key": "pill/train/good/252.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "broken_teeth",
+  "key": "zipper/test/broken_teeth/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "broken_teeth",
+  "key": "zipper/test/broken_teeth/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "broken_teeth",
+  "key": "zipper/test/broken_teeth/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "broken_teeth",
+  "key": "zipper/test/broken_teeth/003.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "broken_teeth",
+  "key": "zipper/test/broken_teeth/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "broken_teeth",
+  "key": "zipper/test/broken_teeth/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "broken_teeth",
+  "key": "zipper/test/broken_teeth/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "broken_teeth",
+  "key": "zipper/test/broken_teeth/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "broken_teeth",
+  "key": "zipper/test/broken_teeth/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "broken_teeth",
+  "key": "zipper/test/broken_teeth/011.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "broken_teeth",
+  "key": "zipper/test/broken_teeth/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "broken_teeth",
+  "key": "zipper/test/broken_teeth/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "broken_teeth",
+  "key": "zipper/test/broken_teeth/016.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "broken_teeth",
+  "key": "zipper/test/broken_teeth/017.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "combined",
+  "key": "zipper/test/combined/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "combined",
+  "key": "zipper/test/combined/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "combined",
+  "key": "zipper/test/combined/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "combined",
+  "key": "zipper/test/combined/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "combined",
+  "key": "zipper/test/combined/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "combined",
+  "key": "zipper/test/combined/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "combined",
+  "key": "zipper/test/combined/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "combined",
+  "key": "zipper/test/combined/007.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "combined",
+  "key": "zipper/test/combined/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "combined",
+  "key": "zipper/test/combined/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "combined",
+  "key": "zipper/test/combined/011.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "combined",
+  "key": "zipper/test/combined/012.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "combined",
+  "key": "zipper/test/combined/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "combined",
+  "key": "zipper/test/combined/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_border",
+  "key": "zipper/test/fabric_border/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_border",
+  "key": "zipper/test/fabric_border/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_border",
+  "key": "zipper/test/fabric_border/002.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_border",
+  "key": "zipper/test/fabric_border/003.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_border",
+  "key": "zipper/test/fabric_border/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_border",
+  "key": "zipper/test/fabric_border/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_border",
+  "key": "zipper/test/fabric_border/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_border",
+  "key": "zipper/test/fabric_border/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_border",
+  "key": "zipper/test/fabric_border/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_border",
+  "key": "zipper/test/fabric_border/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_border",
+  "key": "zipper/test/fabric_border/012.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_border",
+  "key": "zipper/test/fabric_border/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_border",
+  "key": "zipper/test/fabric_border/015.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_border",
+  "key": "zipper/test/fabric_border/016.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_interior",
+  "key": "zipper/test/fabric_interior/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_interior",
+  "key": "zipper/test/fabric_interior/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_interior",
+  "key": "zipper/test/fabric_interior/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_interior",
+  "key": "zipper/test/fabric_interior/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_interior",
+  "key": "zipper/test/fabric_interior/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_interior",
+  "key": "zipper/test/fabric_interior/007.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_interior",
+  "key": "zipper/test/fabric_interior/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_interior",
+  "key": "zipper/test/fabric_interior/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_interior",
+  "key": "zipper/test/fabric_interior/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_interior",
+  "key": "zipper/test/fabric_interior/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_interior",
+  "key": "zipper/test/fabric_interior/012.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_interior",
+  "key": "zipper/test/fabric_interior/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_interior",
+  "key": "zipper/test/fabric_interior/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "fabric_interior",
+  "key": "zipper/test/fabric_interior/015.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/test/good/002.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/test/good/004.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/test/good/005.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/test/good/010.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/test/good/012.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/test/good/014.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/test/good/016.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/test/good/017.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/test/good/020.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/test/good/022.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/test/good/025.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/test/good/026.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/test/good/027.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/test/good/031.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "rough",
+  "key": "zipper/test/rough/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "rough",
+  "key": "zipper/test/rough/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "rough",
+  "key": "zipper/test/rough/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "rough",
+  "key": "zipper/test/rough/004.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "rough",
+  "key": "zipper/test/rough/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "rough",
+  "key": "zipper/test/rough/007.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "rough",
+  "key": "zipper/test/rough/008.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "rough",
+  "key": "zipper/test/rough/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "rough",
+  "key": "zipper/test/rough/011.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "rough",
+  "key": "zipper/test/rough/012.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "rough",
+  "key": "zipper/test/rough/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "rough",
+  "key": "zipper/test/rough/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "rough",
+  "key": "zipper/test/rough/015.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "rough",
+  "key": "zipper/test/rough/016.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "split_teeth",
+  "key": "zipper/test/split_teeth/000.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "split_teeth",
+  "key": "zipper/test/split_teeth/001.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "split_teeth",
+  "key": "zipper/test/split_teeth/002.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "split_teeth",
+  "key": "zipper/test/split_teeth/006.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "split_teeth",
+  "key": "zipper/test/split_teeth/007.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "split_teeth",
+  "key": "zipper/test/split_teeth/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "split_teeth",
+  "key": "zipper/test/split_teeth/009.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "split_teeth",
+  "key": "zipper/test/split_teeth/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "split_teeth",
+  "key": "zipper/test/split_teeth/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "split_teeth",
+  "key": "zipper/test/split_teeth/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "split_teeth",
+  "key": "zipper/test/split_teeth/013.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "split_teeth",
+  "key": "zipper/test/split_teeth/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "split_teeth",
+  "key": "zipper/test/split_teeth/015.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "split_teeth",
+  "key": "zipper/test/split_teeth/016.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "squeezed_teeth",
+  "key": "zipper/test/squeezed_teeth/000.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "squeezed_teeth",
+  "key": "zipper/test/squeezed_teeth/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "squeezed_teeth",
+  "key": "zipper/test/squeezed_teeth/003.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "squeezed_teeth",
+  "key": "zipper/test/squeezed_teeth/004.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "squeezed_teeth",
+  "key": "zipper/test/squeezed_teeth/005.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "squeezed_teeth",
+  "key": "zipper/test/squeezed_teeth/006.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "squeezed_teeth",
+  "key": "zipper/test/squeezed_teeth/007.png",
+  "subset": "holdout"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "squeezed_teeth",
+  "key": "zipper/test/squeezed_teeth/008.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "squeezed_teeth",
+  "key": "zipper/test/squeezed_teeth/009.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "squeezed_teeth",
+  "key": "zipper/test/squeezed_teeth/010.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "squeezed_teeth",
+  "key": "zipper/test/squeezed_teeth/011.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "squeezed_teeth",
+  "key": "zipper/test/squeezed_teeth/012.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "squeezed_teeth",
+  "key": "zipper/test/squeezed_teeth/013.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "squeezed_teeth",
+  "key": "zipper/test/squeezed_teeth/014.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/001.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/054.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/132.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/138.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/142.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/146.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/147.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/149.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/152.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/183.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/212.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/213.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/219.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/222.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/230.png",
+  "subset": "train"
+ },
+ {
+  "domain": "packaging",
+  "category": "zipper",
+  "kind": "good",
+  "key": "zipper/train/good/237.png",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos01/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos01/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos01/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos01/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos01/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos01/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos01/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos01/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos02/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos02/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos02/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos02/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos02/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos02/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos02/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos02/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos03/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos03/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos03/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos03/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos03/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos03/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos03/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos03/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos04/Part0.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos04/Part1.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos04/Part2.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos04/Part3.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos04/Part4.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos04/Part5.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos04/Part6.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos04/Part7.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos05/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos05/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos05/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos05/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos05/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos05/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos05/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos05/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos06/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos06/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos06/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos06/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos06/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos06/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos06/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos06/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos07/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos07/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos07/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos07/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos07/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos07/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos07/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos07/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos08/Part0.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos08/Part1.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos08/Part2.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos08/Part3.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos08/Part4.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos08/Part5.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos08/Part6.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos08/Part7.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos09/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos09/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos09/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos09/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos09/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos09/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos09/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos09/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos10/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos10/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos10/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos10/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos10/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos10/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos10/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos10/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos11/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos11/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos11/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos11/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos11/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos11/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos11/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos11/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos12/Part0.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos12/Part1.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos12/Part2.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos12/Part3.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos12/Part4.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos12/Part5.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos12/Part6.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos12/Part7.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos13/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos13/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos13/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos13/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos13/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos13/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos13/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos13/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos14/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos14/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos14/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos14/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos14/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos14/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos14/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos14/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos15/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos15/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos15/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos15/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos15/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos15/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos15/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos15/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos16/Part0.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos16/Part1.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos16/Part2.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos16/Part3.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos16/Part4.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos16/Part5.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos16/Part6.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos16/Part7.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos17/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos17/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos17/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos17/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos17/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos17/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos17/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos17/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos18/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos18/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos18/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos18/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos18/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos18/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos18/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos18/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos19/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos19/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos19/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos19/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos19/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos19/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos19/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos19/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos20/Part0.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos20/Part1.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos20/Part2.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos20/Part3.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos20/Part4.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos20/Part5.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos20/Part6.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos20/Part7.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos21/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos21/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos21/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos21/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos21/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos21/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos21/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos22/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos22/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos22/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos22/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos22/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos22/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos22/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos22/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos23/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos23/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos23/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos23/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos23/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos23/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos23/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos23/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos24/Part0.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos24/Part1.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos24/Part2.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos24/Part3.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos24/Part4.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos24/Part5.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos24/Part6.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos24/Part7.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos25/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos25/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos25/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos25/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos25/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos25/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos25/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos25/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos26/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos26/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos26/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos26/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos26/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos26/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos26/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos26/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos27/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos27/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos27/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos27/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos27/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos27/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos27/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos27/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos28/Part0.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos28/Part1.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos28/Part2.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos28/Part3.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos28/Part4.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos28/Part5.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos28/Part6.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos28/Part7.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos29/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos29/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos29/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos29/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos29/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos29/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos29/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos29/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos30/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos30/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos30/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos30/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos30/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos30/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos30/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos30/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos31/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos31/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos31/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos31/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos31/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos31/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos31/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos31/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos32/Part0.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos32/Part1.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos32/Part2.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos32/Part3.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos32/Part4.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos32/Part5.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos32/Part6.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos32/Part7.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos33/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos33/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos33/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos33/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos33/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos33/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos33/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos33/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos34/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos34/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos34/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos34/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos34/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos34/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos34/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos34/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos35/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos35/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos35/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos35/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos35/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos35/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos35/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos35/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos36/Part0.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos36/Part1.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos36/Part2.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos36/Part3.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos36/Part4.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos36/Part5.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos36/Part6.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos36/Part7.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos37/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos37/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos37/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos37/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos37/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos37/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos37/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos37/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos38/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos38/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos38/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos38/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos38/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos38/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos38/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos38/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos39/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos39/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos39/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos39/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos39/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos39/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos39/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos39/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos40/Part0.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos40/Part1.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos40/Part2.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos40/Part3.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos40/Part4.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos40/Part5.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos40/Part6.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos40/Part7.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos41/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos41/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos41/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos41/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos41/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos41/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos41/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos41/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos42/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos42/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos42/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos42/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos42/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos42/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos42/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos42/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos43/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos43/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos43/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos43/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos43/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos43/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos43/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos43/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos44/Part0.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos44/Part1.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos44/Part2.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos44/Part3.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos44/Part4.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos44/Part5.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos44/Part6.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos44/Part7.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos45/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos45/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos45/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos45/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos45/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos45/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos45/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos45/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos46/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos46/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos46/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos46/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos46/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos46/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos46/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos46/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos47/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos47/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos47/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos47/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos47/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos47/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos47/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos47/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos48/Part0.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos48/Part1.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos48/Part2.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos48/Part3.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos48/Part4.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos48/Part5.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos48/Part6.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos48/Part7.jpg",
+  "subset": "holdout"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos49/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos49/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos49/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos49/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos49/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos49/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos49/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos49/Part7.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos50/Part0.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos50/Part1.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos50/Part2.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos50/Part3.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "component_crack",
+  "key": "KolektorSDD/kos50/Part4.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos50/Part5.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos50/Part6.jpg",
+  "subset": "train"
+ },
+ {
+  "domain": "automotive",
+  "category": "kolektor",
+  "kind": "good",
+  "key": "KolektorSDD/kos50/Part7.jpg",
+  "subset": "train"
+ }
+]

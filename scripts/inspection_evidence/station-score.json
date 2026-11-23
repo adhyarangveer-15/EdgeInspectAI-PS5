@@ -1,0 +1,34 @@
+{
+  "1.0": {
+    "empty_seconds": 60,
+    "empty_events": 0,
+    "clean": 8,
+    "clean_flagged": 0,
+    "clean_raw": 3,
+    "clean_not_seen": 0,
+    "clean_abstained": 0,
+    "box_fn": 15,
+    "defective": 8,
+    "defective_flagged": 1,
+    "defective_raw": 3,
+    "defective_not_seen": 0,
+    "defective_abstained": 2,
+    "box_tp": 37,
+    "box_fp": 1
+  },
+  "0.72": {
+    "empty_seconds": 60,
+    "empty_events": 0,
+    "clean": 8,
+    "clean_flagged": 0,
+    "clean_raw": 3,
+    "clean_not_seen": 0,
+    "clean_abstained": 8,
+    "box_fn": 52,
+    "defective": 8,
+    "defective_flagged": 0,
+    "defective_raw": 3,
+    "defective_not_seen": 0,
+    "defective_abstained": 8
+  }
+}

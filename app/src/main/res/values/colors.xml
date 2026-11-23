@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="screen_background">#FFF4F6F8</color>
+    <color name="card_surface">#FFFFFFFF</color>
+    <color name="card_stroke">#FFE1E7EC</color>
+    <color name="coverage_background">#FFFFF8EC</color>
+    <color name="preview_background">#FFE9EEF2</color>
+    <color name="ink">#FF1F2937</color>
+    <color name="muted_ink">#FF6B7280</color>
+    <color name="brand_green">#FF128F68</color>
+    <color name="status_red">#FFB54745</color>
+    <color name="status_amber">#FF9A6700</color>
+</resources>
+

@@ -1,0 +1,7 @@
+gradlew text eol=lf
+*.bat text eol=crlf
+*.onnx binary
+*.tflite binary
+*.jar binary
+*.mp4 binary
+*.pdf binary

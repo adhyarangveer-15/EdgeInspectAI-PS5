@@ -1,0 +1,8 @@
+EdgeInspectAI steel surface detector
+Locally fine-tuned YOLOv8n initialized from generic COCO weights (SHA-256 f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36).
+Data: KeenForgeAI/NEU-DET-corrected, revision cbb799e5e5b8198d6228d94778f835082e42883c. See NEU-DATA-LICENSE.txt for attribution and separate image terms.
+Source: https://huggingface.co/datasets/KeenForgeAI/NEU-DET-corrected/tree/cbb799e5e5b8198d6228d94778f835082e42883c
+Generic weights: https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8n.pt
+Training and export: scripts/train_partitioned.py. Metrics: Factory validation report and evidence archive.
+steel_neu.onnx (320): 04ce4ce37d9308125f5cc6b7709f2d4eb7fc154817d8661d419035012d36f378
+steel_detail.onnx (640): 68bbce8456b05afb28a172dde1d8a54d8d83096eaccdc2a4e2ca0456a6d9a018

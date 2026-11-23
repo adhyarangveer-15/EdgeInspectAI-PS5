@@ -1,0 +1,267 @@
+[
+  {
+    "page": 1,
+    "domain": "PCB",
+    "card": "A",
+    "source_label": "Clean",
+    "observed": "No candidate in setup samples",
+    "blank_overlay": "Unverified",
+    "recordings": [
+      "PCB-setup-01.mp4"
+    ]
+  },
+  {
+    "page": 2,
+    "domain": "PCB",
+    "card": "B",
+    "source_label": "Open circuit",
+    "observed": "Open circuit, spurious copper",
+    "blank_overlay": "Unverified",
+    "recordings": [
+      "PCB-B-110546.mp4"
+    ]
+  },
+  {
+    "page": 3,
+    "domain": "PCB",
+    "card": "C",
+    "source_label": "Missing hole",
+    "observed": "Missing hole, open circuit",
+    "blank_overlay": "Unverified",
+    "recordings": [
+      "PCB-C-110914.mp4"
+    ]
+  },
+  {
+    "page": 4,
+    "domain": "PCB",
+    "card": "D",
+    "source_label": "Clean",
+    "observed": "No candidate in samples",
+    "blank_overlay": "Unverified",
+    "recordings": [
+      "PCB-D-111503.mp4"
+    ]
+  },
+  {
+    "page": 5,
+    "domain": "Steel",
+    "card": "A",
+    "source_label": "Defect present",
+    "observed": "Scratches",
+    "blank_overlay": "Unverified",
+    "recordings": [
+      "Steel-A-111723.mp4"
+    ]
+  },
+  {
+    "page": 6,
+    "domain": "Steel",
+    "card": "B",
+    "source_label": "Clean",
+    "observed": "Scratches, patches, pitted surface",
+    "blank_overlay": "Unverified",
+    "recordings": [
+      "Steel-B-111947.mp4"
+    ]
+  },
+  {
+    "page": 7,
+    "domain": "Steel",
+    "card": "C",
+    "source_label": "Clean",
+    "observed": "Scratches, pitted surface",
+    "blank_overlay": "Unverified",
+    "recordings": [
+      "Steel-C-112217.mp4"
+    ]
+  },
+  {
+    "page": 8,
+    "domain": "Steel",
+    "card": "D",
+    "source_label": "Defect present",
+    "observed": "Scratches",
+    "blank_overlay": "Yes",
+    "recordings": [
+      "Steel-D-112430.mp4"
+    ]
+  },
+  {
+    "page": 9,
+    "domain": "Textile",
+    "card": "A",
+    "source_label": "Hole (carpet)",
+    "observed": "Discoloration, cut; hole unverified",
+    "blank_overlay": "Yes",
+    "recordings": [
+      "Textile-A-190814.mp4"
+    ]
+  },
+  {
+    "page": 10,
+    "domain": "Textile",
+    "card": "B",
+    "source_label": "Clean (carpet)",
+    "observed": "Discoloration",
+    "blank_overlay": "Yes",
+    "recordings": [
+      "Textile-B-191129.mp4"
+    ]
+  },
+  {
+    "page": 11,
+    "domain": "Textile",
+    "card": "C",
+    "source_label": "Thread (carpet)",
+    "observed": "Thread irregularity, discoloration",
+    "blank_overlay": "Yes",
+    "recordings": [
+      "Textile-C-191426.mp4"
+    ]
+  },
+  {
+    "page": 12,
+    "domain": "Textile",
+    "card": "D",
+    "source_label": "Clean (carpet)",
+    "observed": "Thread irregularity, discoloration",
+    "blank_overlay": "Yes",
+    "recordings": [
+      "Textile-D-191730.mp4"
+    ]
+  },
+  {
+    "page": 13,
+    "domain": "Packaging",
+    "card": "A",
+    "source_label": "Clean (bottle)",
+    "observed": "Contamination, broken wall",
+    "blank_overlay": "Yes",
+    "recordings": [
+      "Packaging-A-192355.mp4",
+      "Packaging-A-return-105433.mp4"
+    ]
+  },
+  {
+    "page": 14,
+    "domain": "Packaging",
+    "card": "B",
+    "source_label": "Broken large (bottle)",
+    "observed": "Broken wall, contamination",
+    "blank_overlay": "Yes",
+    "recordings": [
+      "Packaging-B-105633.mp4"
+    ]
+  },
+  {
+    "page": 15,
+    "domain": "Packaging",
+    "card": "C",
+    "source_label": "Clean (bottle)",
+    "observed": "Contamination, broken wall",
+    "blank_overlay": "Yes",
+    "recordings": [
+      "Packaging-C-105856.mp4"
+    ]
+  },
+  {
+    "page": 16,
+    "domain": "Packaging",
+    "card": "D",
+    "source_label": "Contamination (bottle)",
+    "observed": "Contamination",
+    "blank_overlay": "Yes",
+    "recordings": [
+      "Packaging-D-192046.mp4"
+    ]
+  },
+  {
+    "page": 17,
+    "domain": "Automotive",
+    "card": "A",
+    "source_label": "Clean (metal nut)",
+    "observed": "Scratch, bent",
+    "blank_overlay": "None seen",
+    "recordings": [
+      "Automotive-A-110254.mp4"
+    ]
+  },
+  {
+    "page": 18,
+    "domain": "Automotive",
+    "card": "B",
+    "source_label": "Scratch (metal nut)",
+    "observed": "Scratch, bent, discoloration",
+    "blank_overlay": "Yes",
+    "recordings": [
+      "Automotive-B-110539.mp4"
+    ]
+  },
+  {
+    "page": 19,
+    "domain": "Automotive",
+    "card": "C",
+    "source_label": "Bent (metal nut)",
+    "observed": "Bent, discoloration",
+    "blank_overlay": "None seen",
+    "recordings": [
+      "Automotive-C-110803.mp4"
+    ]
+  },
+  {
+    "page": 20,
+    "domain": "Automotive",
+    "card": "D",
+    "source_label": "Clean (metal nut)",
+    "observed": "Discoloration",
+    "blank_overlay": "None seen",
+    "recordings": [
+      "Automotive-D-111114.mp4"
+    ]
+  },
+  {
+    "page": 21,
+    "domain": "Pharma",
+    "card": "A",
+    "source_label": "Crack (pill)",
+    "observed": "Crack, contamination",
+    "blank_overlay": "Yes",
+    "recordings": [
+      "Pharma-A-111459.mp4"
+    ]
+  },
+  {
+    "page": 22,
+    "domain": "Pharma",
+    "card": "B",
+    "source_label": "Clean (capsule)",
+    "observed": "Scratch, deformation",
+    "blank_overlay": "Yes",
+    "recordings": [
+      "Pharma-B-111811.mp4"
+    ]
+  },
+  {
+    "page": 23,
+    "domain": "Pharma",
+    "card": "C",
+    "source_label": "Clean (pill)",
+    "observed": "Imprint defect, scratch",
+    "blank_overlay": "None seen",
+    "recordings": [
+      "Pharma-C-112054.mp4"
+    ]
+  },
+  {
+    "page": 24,
+    "domain": "Pharma",
+    "card": "D",
+    "source_label": "Faulty imprint (capsule)",
+    "observed": "Generic anomaly; imprint unverified",
+    "blank_overlay": "Yes",
+    "recordings": [
+      "Pharma-D-112329.mp4"
+    ]
+  }
+]

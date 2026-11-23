@@ -1,0 +1,34 @@
+{
+  "textile": {
+    "fit": 124,
+    "holdout": 63,
+    "TP": 32,
+    "FN": 3,
+    "TN": 22,
+    "FP": 6
+  },
+  "packaging": {
+    "fit": 132,
+    "holdout": 68,
+    "TP": 40,
+    "FN": 0,
+    "TN": 19,
+    "FP": 9
+  },
+  "automotive": {
+    "fit": 359,
+    "holdout": 126,
+    "TP": 25,
+    "FN": 3,
+    "TN": 73,
+    "FP": 25
+  },
+  "pharma": {
+    "fit": 148,
+    "holdout": 75,
+    "TP": 35,
+    "FN": 12,
+    "TN": 14,
+    "FP": 14
+  }
+}

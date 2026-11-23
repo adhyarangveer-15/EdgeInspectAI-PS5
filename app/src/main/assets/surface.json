@@ -1,0 +1,101 @@
+{
+  "textile": {
+    "start": 0,
+    "labels": [
+      "bent",
+      "broken strand",
+      "cut",
+      "discoloration",
+      "foreign material",
+      "glue",
+      "hole",
+      "thread irregularity",
+      "unclassified surface anomaly"
+    ],
+    "thresholds": [
+      0.6052550077438354,
+      0.6698048710823059,
+      0.5199999809265137,
+      0.5199999809265137,
+      0.7915896773338318,
+      0.7522888779640198,
+      0.5199999809265137,
+      0.9079643487930298,
+      0.5
+    ],
+    "review_channel": 33,
+    "review_threshold": 0.5850140452384949
+  },
+  "packaging": {
+    "start": 9,
+    "labels": [
+      "broken wall",
+      "closure damage",
+      "closure edge damage",
+      "closure fabric damage",
+      "contamination",
+      "mixed surface damage",
+      "rough",
+      "unclassified surface anomaly"
+    ],
+    "thresholds": [
+      0.5199999809265137,
+      0.9251958727836609,
+      0.7118909955024719,
+      0.9724828004837036,
+      0.7741080522537231,
+      0.8989927768707275,
+      0.8497351408004761,
+      0.545603334903717
+    ]
+  },
+  "automotive": {
+    "start": 17,
+    "labels": [
+      "bent",
+      "discoloration",
+      "orientation mismatch",
+      "scratch",
+      "surface crack",
+      "unclassified surface anomaly"
+    ],
+    "thresholds": [
+      0.8449966311454773,
+      0.9601393938064575,
+      0.9958442449569702,
+      0.9978999495506287,
+      0.9687415957450867,
+      0.5331792235374451
+    ]
+  },
+  "pharma": {
+    "start": 23,
+    "labels": [
+      "appearance mismatch",
+      "contamination",
+      "crack",
+      "deformation",
+      "discoloration",
+      "imprint defect",
+      "mixed surface damage",
+      "puncture",
+      "scratch",
+      "unclassified surface anomaly"
+    ],
+    "thresholds": [
+      0.9064236283302307,
+      0.6260311603546143,
+      0.9471238255500793,
+      0.7674825191497803,
+      0.957033634185791,
+      0.9298352003097534,
+      0.988429069519043,
+      0.9932498335838318,
+      0.8650178909301758,
+      0.5
+    ],
+    "review_channel": 34,
+    "review_threshold": 0.6619124412536621,
+    "review_reduction": "top3"
+  }
+}

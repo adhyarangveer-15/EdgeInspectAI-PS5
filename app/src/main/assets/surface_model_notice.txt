@@ -1,0 +1,16 @@
+EdgeInspect surface model • research and noncommercial use
+
+Frozen backbone and feature pyramid: EfficientDet-D0, Ross Wightman, Apache-2.0. Original checkpoint SHA-256 f153e0cfe3c987981ab2d02ce32c8a5fa0b4092bc97abcf95c887e2e05bd4003. https://github.com/rwightman/efficientdet-pytorch
+Industrial heads and normal-patch statistics trained for this build with MVTec AD (MVTec Software GmbH, CC BY-NC-SA 4.0, https://www.mvtec.com/company/research/datasets/mvtec-ad) and KolektorSDD (Kolektor Group d.o.o. and University of Ljubljana, CC BY-NC-SA 4.0, https://www.vicos.si/resources/kolektorsdd/). Adaptations: resizing, training, ONNX conversion and JPEG examples. The surface model and derived sample images are supplied under CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/ .
+Dataset mirror: foersben/mvtec-ad, revision c75b39616f84db43677bcc8228caaafaf5096d7f.
+
+The pharmaceutical gate uses a balanced patch classifier on frozen early and middle backbone features. The mean of the three strongest patch scores triggers review. Training entry point: scripts/fit_pharma_patches.py.
+
+Sample sources:
+review_carpet_hole.jpg = carpet/test/hole/001.png
+review_grid_good.jpg = grid/test/good/000.png
+review_bottle_broken_small.jpg = bottle/test/broken_small/004.png
+review_zipper_split_teeth.jpg = zipper/test/split_teeth/001.png
+review_metal_nut_bent.jpg = metal_nut/test/bent/001.png
+review_pill_crack.jpg = pill/test/crack/016.png
+review_capsule_faulty_imprint.jpg = capsule/test/faulty_imprint/003.png

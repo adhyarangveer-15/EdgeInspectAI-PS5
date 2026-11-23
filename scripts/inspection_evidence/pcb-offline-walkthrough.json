@@ -1,0 +1,43 @@
+{
+  "offline": {
+    "wifi": "0",
+    "data": "0"
+  },
+  "00-offline": 8.32747460000246,
+  "01-reference": 17.3979997000024,
+  "good": {
+    "timestamp": "2026-11-21T16:05:58+05:30",
+    "domain": "PCB inspection",
+    "source": "Aligned PCB | Good reference control \u00b7 paired reference",
+    "result": "NO_CANDIDATE_REVIEW_REQUIRED",
+    "defect_count": "0",
+    "classes": "",
+    "severity": "NONE_DETECTED",
+    "recommendation": "Manual QC check required",
+    "latency_ms": "509.6",
+    "human_review_required": "true"
+  },
+  "02-good": 22.305964099999983,
+  "defect": {
+    "timestamp": "2026-11-21T16:06:10+05:30",
+    "domain": "PCB inspection",
+    "source": "Aligned PCB | Defective scan \u00b7 paired reference",
+    "result": "CANDIDATES_REVIEW_REQUIRED",
+    "defect_count": "5",
+    "classes": "mouse_bite:2|open_circuit:1|pin hole:1|spurious_copper:1",
+    "severity": "CRITICAL",
+    "recommendation": "Hold this PCB for operator review; inspect the indicated region and follow the approved rework or rejection procedure.",
+    "latency_ms": "138.2",
+    "human_review_required": "true"
+  },
+  "03-defect": 33.74140090000219,
+  "advice": "Llama selection \u00b7 PCB-01 \u00b7 CRITICAL\nopen_circuit at 58\u201368% across, 59\u201364% down. Quarantine the board for electrical continuity inspection. Next: Compare the marked copper track and hole against the board drawing.",
+  "04-advisor": 48.142256400002225,
+  "log_checked": true,
+  "05-log": 54.09802940000009,
+  "end": {
+    "wifi": "0",
+    "data": "0"
+  },
+  "restored": true
+}
