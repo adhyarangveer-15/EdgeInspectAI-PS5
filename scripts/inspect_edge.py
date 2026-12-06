@@ -93,7 +93,9 @@ def detect(frame, domain, infer, spec):
 
 def has_surface_detail(pixels):
     p = pixels.astype(np.int16)
-    return np.abs(np.diff(p,axis=0)).max() > 8 or np.abs(np.diff(p,axis=1)).max() > 8
+    dh = (np.abs(np.diff(p, axis=0)) > 8).any(axis=2).sum()
+    dw = (np.abs(np.diff(p, axis=1)) > 8).any(axis=2).sum()
+    return int(dh + dw) >= (p.shape[0] * p.shape[1]) // 64
 
 
 def surface_pixels(frame, config):

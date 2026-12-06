@@ -14,7 +14,7 @@ import org.junit.Test
 class InspectionPixelsTest {
     private val context get() = InstrumentationRegistry.getInstrumentation().targetContext
 
-    @Test fun croppedRotatedFramePreservesColorAndGeometry() {
+    @Test fun croppedRotatedFrameClampsBoundsAndPreservesColor() {
         val b = Bitmap.createBitmap(4, 2, Bitmap.Config.ARGB_8888)
         b.setPixel(1, 0, Color.RED)
         b.setPixel(2, 1, Color.BLUE)
@@ -22,6 +22,18 @@ class InspectionPixelsTest {
         assertEquals(2, frame.width)
         assertEquals(Color.RED, frame.getPixel(1, 0))
         assertEquals(Color.BLUE, frame.getPixel(0, 1))
+        val clamped = orientedFrame(b, Rect(-2, -1, 10, 10), 0)
+        assertEquals(4, clamped.width)
+        assertEquals(2, clamped.height)
+    }
+
+    @Test fun sparseSingleLineBlankSheetRequiresRecapture() {
+        val image = Bitmap.createBitmap(256, 256, Bitmap.Config.ARGB_8888)
+        image.eraseColor(Color.WHITE)
+        for (x in 0 until 256) image.setPixel(x, 254, Color.rgb(180, 180, 180))
+        val px = IntArray(256 * 256)
+        image.getPixels(px, 0, 256, 0, 0, 256, 256)
+        assertFalse(hasSurfaceDetail(px, 256))
     }
 
     @Test fun exifUploadMatchesRotatedCameraPixels() {

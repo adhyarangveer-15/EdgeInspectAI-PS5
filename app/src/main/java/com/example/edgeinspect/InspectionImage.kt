@@ -38,6 +38,12 @@ internal fun decodeInspectionImage(contentResolver: ContentResolver, uri: Uri): 
 }
 
 internal fun orientedFrame(bitmap: Bitmap, crop: Rect, degrees: Int): Bitmap {
+    val left = crop.left.coerceIn(0, (bitmap.width - 1).coerceAtLeast(0))
+    val top = crop.top.coerceIn(0, (bitmap.height - 1).coerceAtLeast(0))
+    val right = crop.right.coerceIn(left + 1, bitmap.width)
+    val bottom = crop.bottom.coerceIn(top + 1, bitmap.height)
+    val w = (right - left).coerceAtLeast(1)
+    val h = (bottom - top).coerceAtLeast(1)
     val matrix = Matrix().apply { postRotate(degrees.toFloat()) }
-    return Bitmap.createBitmap(bitmap, crop.left, crop.top, crop.width(), crop.height(), matrix, false)
+    return Bitmap.createBitmap(bitmap, left, top, w, h, matrix, false)
 }

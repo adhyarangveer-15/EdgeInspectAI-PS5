@@ -158,6 +158,7 @@ class MainActivity : AppCompatActivity() {
     private var selectedBitmap: Bitmap? = null
     private var currentSource = Source.SAMPLE
     private var currentDomainIndex = 0
+    private var domainInitialized = false
     private var currentSamples = pcbSamples
     private var lastAlertAt = 0L
     private var hasInspection = false
@@ -399,7 +400,8 @@ class MainActivity : AppCompatActivity() {
         domainPicker.adapter = adapter
         domainPicker.onItemSelectedListener = object : AdapterView.OnItemSelectedListener {
             override fun onItemSelected(parent: AdapterView<*>?, view: View?, position: Int, id: Long) {
-                if (position !in domains.indices || position == currentDomainIndex && currentSamples.isNotEmpty()) return
+                if (position !in domains.indices || (domainInitialized && position == currentDomainIndex && currentSamples.isNotEmpty())) return
+                domainInitialized = true
                 currentDomainIndex = position
                 findViewById<Button>(R.id.btnPharmaReviews).visibility=if(currentDomain.surfaceKey=="pharma") View.VISIBLE else View.GONE
                 val selected = currentDomain
@@ -1056,7 +1058,6 @@ class MainActivity : AppCompatActivity() {
                 lastFrozenDetections = emptyList()
                 lastCameraFrame = null
                 btnFreeze.isEnabled = false
-                overlayView.setResults(emptyList())
                 tvResultDetail.text = e.localizedMessage ?: "Could not analyze this camera frame."
             }
         } finally {
@@ -1128,7 +1129,8 @@ class MainActivity : AppCompatActivity() {
             detailedModel=domain.model
         }
         val detail=requireNotNull(detailDetector)
-        val merged=(fast+detail.detect(bitmap,.45f,.45f)).toMutableList()
+        val alreadyFullFp32 = domain.model == YoloModel.PCB && (engine == VisionEngine.GPU || engine == VisionEngine.NNAPI)
+        val merged = (if (alreadyFullFp32) fast else fast + detail.detect(bitmap, .45f, .45f)).toMutableList()
         if ((detailed && domain.model == YoloModel.PCB) || merged.none { it.confidence >= .75f }) {
             // Overlapping quadrants cover the full part, including defects across a tile seam.
             val w=(bitmap.width*.62).toInt().coerceAtLeast(1)

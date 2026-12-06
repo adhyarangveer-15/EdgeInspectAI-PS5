@@ -19,16 +19,49 @@ internal class ReferenceBoard(context: Context) : AutoCloseable {
         require(bitmap.width == size && bitmap.height == size) { "Choose two registered 640 × 640 binary line scans." }
         val pixels = IntArray(size * size)
         bitmap.getPixels(pixels,0,size,0,0,size,size)
-        var extremes=0
-        var whites=0
+        val hist = IntArray(256)
+        var totalSum = 0L
         for (i in pixels.indices) {
             val rgb = pixels[i]
             val gray = (77*((rgb ushr 16) and 255)+150*((rgb ushr 8) and 255)+29*(rgb and 255)) ushr 8
-            if (gray < 30 || gray > 225) extremes++
-            pixels[i] = if (gray >= 128) 1 else 0
+            pixels[i] = gray
+            hist[gray]++
+            totalSum += gray
+        }
+        val n = pixels.size.toDouble()
+        var wB = 0
+        var sumB = 0L
+        var maxVar = -1.0
+        var mu0Best = 0.0
+        var mu1Best = 0.0
+        for (t in 0..255) {
+            wB += hist[t]
+            if (wB == 0) continue
+            val wF = pixels.size - wB
+            if (wF == 0) break
+            sumB += t.toLong() * hist[t]
+            val mB = sumB / wB.toDouble()
+            val mF = (totalSum - sumB) / wF.toDouble()
+            val between = (wB.toDouble() / n) * (wF.toDouble() / n) * (mB - mF) * (mB - mF)
+            if (between > maxVar) {
+                maxVar = between
+                mu0Best = mB
+                mu1Best = mF
+            }
+        }
+        val span = mu1Best - mu0Best
+        val cutoff = ((mu0Best + mu1Best) * 0.5).toInt()
+        val bandLow = (mu0Best + span * 0.25).toInt()
+        val bandHigh = (mu1Best - span * 0.25).toInt()
+        var extremes = 0
+        var whites = 0
+        for (i in pixels.indices) {
+            val g = pixels[i]
+            if (g <= bandLow || g >= bandHigh) extremes++
+            pixels[i] = if (g >= cutoff) 1 else 0
             whites += pixels[i]
         }
-        require(extremes >= pixels.size*.9 && whites in pixels.size/20..pixels.size*19/20) {
+        require(span >= 80.0 && extremes >= pixels.size * 0.9 && whites in pixels.size / 20..pixels.size * 19 / 20) {
             "This comparison needs a high-contrast binary scan with visible copper and background."
         }
         return pixels

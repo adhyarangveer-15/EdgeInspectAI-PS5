@@ -13,9 +13,17 @@ internal fun hasSurfaceDetail(pixels: IntArray, width: Int): Boolean {
         }
         return false
     }
+    var count = 0
+    val minEdges = pixels.size / 64
     for (i in pixels.indices) {
-        if (i % width != 0 && edge(pixels[i], pixels[i-1])) return true
-        if (i >= width && edge(pixels[i], pixels[i-width])) return true
+        if (i % width != 0 && edge(pixels[i], pixels[i - 1])) {
+            count++
+            if (count >= minEdges) return true
+        }
+        if (i >= width && edge(pixels[i], pixels[i - width])) {
+            count++
+            if (count >= minEdges) return true
+        }
     }
     return false
 }

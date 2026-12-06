@@ -9,8 +9,10 @@ android {
     }
 
     defaultConfig {
-        applicationId = if (providers.gradleProperty("isolatedAudit").isPresent)
+        val auditMode = providers.gradleProperty("isolatedAudit").isPresent
+        applicationId = if (auditMode)
             "com.example.edgeinspect.offline.audit" else "com.example.edgeinspect.offline"
+        manifestPlaceholders["appLabel"] = if (auditMode) "EdgeAI v2" else "EdgeAI v2 Pro"
         minSdk = 26
         targetSdk = 37
         versionCode = 1

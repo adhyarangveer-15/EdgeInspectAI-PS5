@@ -136,7 +136,7 @@ def replay(image, domain, engine, out):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output",type=Path)
-    parser.add_argument("--domain",choices=("pcb","steel","pharma","automotive"),required=True)
+    parser.add_argument("--domain",choices=("pcb","steel","pharma","automotive","textile","packaging"),required=True)
     parser.add_argument("--image",type=Path,required=True)
     parser.add_argument("--engines",nargs="+",default=["CPU","NNAPI","GPU"])
     args = parser.parse_args()
