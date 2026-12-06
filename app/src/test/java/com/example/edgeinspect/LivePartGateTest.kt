@@ -28,6 +28,18 @@ class LivePartGateTest {
         assertTrue(gate.confirmed(listOf(hit)).isEmpty())
     }
 
+    @Test fun provisionalBoxesRemainVisibleAndSingleFrameModeCanAlertImmediately() {
+        val gate = LivePartGate()
+        gate.calibrate(blank)
+        assertTrue(gate.hasPart(part))
+        assertTrue(gate.confirmed(listOf(hit)).isEmpty())
+        assertEquals(listOf(hit), gate.provisional())
+        assertEquals(listOf(hit), gate.confirmed(listOf(hit), smooth = false))
+        assertTrue(gate.provisional().isEmpty())
+        assertFalse(gate.hasPart(blank))
+        assertTrue(gate.provisional().isEmpty())
+    }
+
     @Test fun ignoresBoxesOutsideForegroundAndResetsAfterMiss() {
         val gate = LivePartGate()
         gate.calibrate(blank)

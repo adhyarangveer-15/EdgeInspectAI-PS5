@@ -5,7 +5,7 @@ import hashlib,json,platform,time
 from pathlib import Path
 import cv2
 import numpy as np
-from inspect_edge import ASSETS,DOMAINS,detect,make_engine,review
+from inspect_edge import ASSETS,DOMAINS,inspect_frame,make_engine
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
@@ -28,13 +28,13 @@ def main():
             if img is None:raise ValueError(path)
             item=dict(image=path.name,sha256=hashlib.sha256(path.read_bytes()).hexdigest(),results={})
             for infer,name in engines:
-                detect(img,a.domain,infer,spec)
+                inspect_frame(img,a.domain,infer,spec)
                 item["results"][name]=dict(latency_ms=[])
             for run in range(a.runs):
                 for infer,name in (engines if run%2==0 else reversed(engines)):
-                    start=time.perf_counter();hits=detect(img,a.domain,infer,spec)
+                    start=time.perf_counter();hits,priority,_=inspect_frame(img,a.domain,infer,spec)
                     record=item["results"][name];record["latency_ms"].append((time.perf_counter()-start)*1000)
-                    record.update(priority=review(a.domain,hits)[0],hits=hits)
+                    record.update(priority=priority,hits=hits)
             for record in item["results"].values():
                 record["p50_ms"],record["p95_ms"]=map(float,np.percentile(record["latency_ms"],[50,95]))
             if a.hef:

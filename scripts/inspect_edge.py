@@ -53,6 +53,10 @@ def make_engine(stack, domain, hef, onnx_path=None):
     infer.input_size=sess.get_inputs()[0].shape[-1]
     return infer,"ONNX CPU"
 
+class InsufficientSurfaceDetail(ValueError):
+    pass
+
+
 def detect(frame, domain, infer, spec):
     h,w=frame.shape[:2]
     if domain in LABELS:
@@ -81,8 +85,24 @@ def detect(frame, domain, infer, spec):
                 i=ix[j]; x,y,bw,bh=bounds[i]
                 hits.append(dict(label=LABELS[domain][c],score=scores[i],box=[int(x),int(y),int(x+bw),int(y+bh)]))
         return hits
-    mat=cv2.cvtColor(cv2.resize(frame,(256,256)),cv2.COLOR_BGR2RGB).astype(np.float32)/255
-    maps=infer(mat)
+    pixels=surface_pixels(frame,spec[domain])
+    if not has_surface_detail(pixels):
+        raise InsufficientSurfaceDetail("No visible surface detail. Reframe the part and repeat inspection.")
+    return surface_hits(infer(pixels.astype(np.float32)/255),domain,spec,w,h)
+
+
+def has_surface_detail(pixels):
+    p = pixels.astype(np.int16)
+    return np.abs(np.diff(p,axis=0)).max() > 8 or np.abs(np.diff(p,axis=1)).max() > 8
+
+
+def surface_pixels(frame, config):
+    area = config.get("resize") == "area" and min(frame.shape[:2]) >= 256
+    pixels = cv2.resize(frame,(256,256),interpolation=cv2.INTER_AREA if area else cv2.INTER_LINEAR)
+    return cv2.cvtColor(pixels,cv2.COLOR_BGR2RGB)
+
+
+def surface_hits(maps,domain,spec,w,h):
     if maps.shape[:2]==(32,32):maps=maps.transpose(2,0,1)
     if maps.ndim!=3 or maps.shape[1:]!=(32,32):raise ValueError(f"Incompatible surface heatmaps: {maps.shape}")
     d=spec[domain]; hits=[]
@@ -117,6 +137,15 @@ def review(domain,hits):
     if labels <= {"unclassified surface anomaly", "whole-image appearance review"}:priority="REVIEW"
     return priority,ACTIONS[domain]
 
+def inspect_frame(frame,domain,infer,spec):
+    try:
+        hits = detect(frame,domain,infer,spec)
+    except InsufficientSurfaceDetail as error:
+        return [],"RECAPTURE",str(error)
+    priority,action = review(domain,hits)
+    return hits,priority,action
+
+
 def advise(runner,pte,tokenizer,row):
     labels=", ".join(sorted({hit["label"] for hit in row["candidates"]})) or "none detected"
     prompt=f"<|begin_of_text|><|start_header_id|>system<|end_header_id|>\nGive one verification step. Keep the operator review priority.<|eot_id|><|start_header_id|>user<|end_header_id|>\nArea {row['domain']}. Candidates {labels}. Priority {row['priority']}. {row['action']}<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n"
@@ -143,8 +172,8 @@ def main():
         while True:
             frame=cap.read()[1] if cap else cv2.imread(str(args.image))
             if frame is None:raise RuntimeError("Could not read inspection image")
-            start=time.perf_counter();hits=detect(frame,args.domain,infer,spec)
-            priority,action=review(args.domain,hits)
+            start=time.perf_counter()
+            hits,priority,action=inspect_frame(frame,args.domain,infer,spec)
             row=dict(timestamp=datetime.now(timezone.utc).isoformat(),domain=args.domain,runtime=runtime,
                      ms=round(1000*(time.perf_counter()-start),1),priority=priority,action=action,candidates=hits)
             if cap:
@@ -155,7 +184,7 @@ def main():
                 cv2.imshow("EdgeInspect",frame); key=cv2.waitKey(1)&255
                 if key==27:break
                 if key!=32:continue
-            if args.llama_runner:
+            if args.llama_runner and priority != "RECAPTURE":
                 try:row["llama_advice"]=advise(args.llama_runner,args.pte,args.tokenizer,row)
                 except (OSError,subprocess.SubprocessError) as err:row["advisor_error"]=str(err)
             print(json.dumps(row),flush=True)

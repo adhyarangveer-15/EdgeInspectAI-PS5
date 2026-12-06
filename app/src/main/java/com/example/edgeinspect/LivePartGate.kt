@@ -31,7 +31,9 @@ class LivePartGate {
 
     fun resetTracks() { previous = emptyList() }
 
-    fun confirmed(boxes: List<Recognition>): List<Recognition> {
+    fun provisional(): List<Recognition> = previous.filter { it.frames < 3 }.map { it.box }
+
+    fun confirmed(boxes: List<Recognition>, smooth: Boolean = true): List<Recognition> {
         val available = previous.toMutableList()
         previous = boxes.sortedByDescending { it.confidence }.filter { box ->
             val left = (box.x1 * SIDE).toInt().coerceIn(0, SIDE-1)
@@ -41,7 +43,8 @@ class LivePartGate {
             (top..bottom).any { y -> (left..right).any { x -> changed[y*SIDE+x] } }
         }.map { box ->
             val best = available.filter { it.box.label == box.label }.maxByOrNull { overlap(it.box, box) }
-            if (best != null && overlap(best.box, box) >= .25f) {
+            if (!smooth) Track(box, 3)
+            else if (best != null && overlap(best.box, box) >= .25f) {
                 available.remove(best)
                 Track(box, minOf(3, best.frames + 1))
             } else Track(box, 1)

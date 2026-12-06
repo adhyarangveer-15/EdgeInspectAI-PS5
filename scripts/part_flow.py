@@ -7,7 +7,7 @@ from pathlib import Path
 import time
 import cv2
 import numpy as np
-from inspect_edge import ASSETS, DOMAINS, make_engine, detect, review
+from inspect_edge import ASSETS, DOMAINS, make_engine, inspect_frame
 
 def simulate(good,defective):
     images=[cv2.imread(str(p)) for p in (good,defective)]
@@ -91,8 +91,9 @@ def main():
                 if active and occupancy<=.18:
                     active=False
                     if best is not None:
-                        start=time.perf_counter();hits=detect(best,args.domain,infer,spec)
-                        ms=1000*(time.perf_counter()-start);priority,action=review(args.domain,hits)
+                        start=time.perf_counter()
+                        hits,priority,action=inspect_frame(best,args.domain,infer,spec)
+                        ms=1000*(time.perf_counter()-start)
                         prev=f"Part {part}   {priority}   |   {len(hits)} candidate(s)"
                         rows.append(dict(part=part,source=source_name,selected_frame=best_frame,decision_frame=n,
                                          domain=args.domain,review_priority=priority,action=action,hits=hits,

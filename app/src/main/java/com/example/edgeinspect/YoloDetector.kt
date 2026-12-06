@@ -71,7 +71,8 @@ class YoloDetector(private val context: Context, model: YoloModel = YoloModel.PC
         runtimeDescription = "${opened.engine.title} · ${if (asset == "pcb_detail_int8.onnx") "INT8 QDQ · " else ""}${inputSize}px"
     }
 
-    fun detect(bitmap: Bitmap, confThreshold: Float = 0.35f, iouThreshold: Float = 0.50f): List<Recognition> {
+    fun detect(bitmap: Bitmap, confThreshold: Float = 0.35f, iouThreshold: Float = 0.50f,
+               capture: ((String, FloatBuffer) -> Unit)? = null): List<Recognition> {
         // Match the evaluation pipeline: preserve aspect ratio and pad with YOLO's 114 gray.
         val scale = min(inputSize.toFloat() / bitmap.width, inputSize.toFloat() / bitmap.height)
         val resizedWidth = (bitmap.width * scale).roundToInt().coerceIn(1, inputSize)
@@ -92,7 +93,7 @@ class YoloDetector(private val context: Context, model: YoloModel = YoloModel.PC
                 // GPU delegates must be created, invoked and closed on the analyzer thread.
                 val mobileAsset = if (asset == "pcb_detail_int8.onnx") "best.tflite" else asset.replace(".onnx", ".tflite")
                 val model = mobile ?: MobileYolo(context, mobileAsset, inputSize, engine).also { mobile = it }
-                val hits = model.detect(inputPixels, labels, confThreshold, padLeft, padTop, resizedWidth, resizedHeight)
+                val hits = model.detect(inputPixels, labels, confThreshold, padLeft, padTop, resizedWidth, resizedHeight, capture)
                 runtimeDescription = "LiteRT ${engine.name} · FP32 weights · ${inputSize}px"
                 return applyNms(hits, iouThreshold)
             } catch (e: Exception) {
@@ -120,7 +121,7 @@ class YoloDetector(private val context: Context, model: YoloModel = YoloModel.PC
         }
         inputBuffer.rewind()
 
-        // 2. Run ONNX Inference
+        capture?.invoke("input-nchw", inputBuffer.duplicate())
         val inputTensor = OnnxTensor.createTensor(
             ortEnv, inputBuffer, inputShape
         )
@@ -130,6 +131,7 @@ class YoloDetector(private val context: Context, model: YoloModel = YoloModel.PC
                 val shape = output.info.shape
                 require(shape.size == 3 && shape[0] == 1L && shape[1] == (4 + labels.size).toLong())
                 val buffer = output.floatBuffer
+                capture?.invoke("output", buffer.duplicate())
                 Array(shape[1].toInt()) { FloatArray(shape[2].toInt()).also { buffer.get(it) } }
             }
         }

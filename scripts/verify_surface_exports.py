@@ -8,7 +8,7 @@ from pathlib import Path
 
 import cv2
 import numpy as np
-from inspect_edge import make_engine, detect
+from inspect_edge import make_engine, inspect_frame
 
 
 def main():
@@ -36,9 +36,10 @@ def main():
                     image=archive["image"]
             else:
                 image=np.load(path)
-            hits=detect(cv2.cvtColor(image,cv2.COLOR_RGB2BGR),domain,infer,spec)
+            hits,priority,_=inspect_frame(cv2.cvtColor(image,cv2.COLOR_RGB2BGR),domain,infer,spec)
             defect=kind!="good"
             cm="TP" if hits and defect else "FN" if defect else "FP" if hits else "TN"
+            if priority == "RECAPTURE": cm = "RECAPTURE"
             counts.setdefault(domain+"/"+split,Counter())[cm]+=1
             rows.append(dict(domain=domain,split=split,key=key,kind=kind,outcome=cm))
     args.output.write_text(json.dumps(dict(model_sha256=hashlib.sha256(model.read_bytes()).hexdigest(),

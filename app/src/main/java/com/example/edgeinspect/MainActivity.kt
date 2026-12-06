@@ -7,7 +7,7 @@ import android.content.res.ColorStateList
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.Color
-import android.graphics.Matrix
+
 import android.os.StatFs
 import android.provider.OpenableColumns
 import android.net.Uri
@@ -33,6 +33,7 @@ import androidx.camera.core.Preview
 import androidx.camera.lifecycle.ProcessCameraProvider
 import androidx.camera.view.PreviewView
 import androidx.core.content.ContextCompat
+import androidx.core.view.doOnLayout
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.button.MaterialButtonToggleGroup
 import java.io.File
@@ -162,6 +163,7 @@ class MainActivity : AppCompatActivity() {
     private var hasInspection = false
     @Volatile private var stationCalibration = 0L
     @Volatile private var stationCalibrated = false
+    @Volatile private var smoothLive = true
     private var lastCameraFrame: Bitmap? = null
     private var currentImageName = "PCB | Missing hole"
     private var cameraSession: Any? = null
@@ -283,6 +285,19 @@ class MainActivity : AppCompatActivity() {
             stationCalibration++
             stationCalibrated = true
             resetResult("Measuring the empty station.")
+        }
+        findViewById<android.widget.CheckBox>(R.id.smoothLive).apply {
+            isChecked = getPreferences(MODE_PRIVATE).getBoolean("smoothLive", true)
+            smoothLive = isChecked
+            setOnCheckedChangeListener { _, checked ->
+                smoothLive = checked
+                getPreferences(MODE_PRIVATE).edit().putBoolean("smoothLive", checked).apply()
+                if (currentSource == Source.CAMERA && !isFrozen) {
+                    btnFreeze.isEnabled = false
+                    overlayView.setResults(emptyList())
+                    resetResult("Waiting for the next analyzed frame.")
+                }
+            }
         }
         btnFreeze.setOnClickListener { toggleInspectionLock() }
         btnViewLog.setOnClickListener { showLocalLog() }
@@ -761,6 +776,10 @@ class MainActivity : AppCompatActivity() {
         btnInspect.visibility = if (source == Source.CAMERA) View.GONE else View.VISIBLE
         findViewById<Button>(R.id.btnSetStation).visibility = if (source == Source.CAMERA) View.VISIBLE else View.GONE
         btnFreeze.visibility = if (source == Source.CAMERA) View.VISIBLE else View.GONE
+        findViewById<View>(R.id.smoothLive).apply {
+            visibility = btnFreeze.visibility
+            isEnabled = true
+        }
         imagePreview.visibility = if (source == Source.CAMERA) View.GONE else View.VISIBLE
         cameraPreview.visibility = if (source == Source.CAMERA) View.VISIBLE else View.GONE
 
@@ -872,22 +891,7 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    private fun decodePickedBitmap(uri: Uri): Bitmap? {
-        val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-        if (contentResolver.openInputStream(uri)?.use {
-            BitmapFactory.decodeStream(it, null, bounds)
-            bounds.outWidth > 0 && bounds.outHeight > 0
-        } != true) return null
-
-        var sampleSize = 1
-        while (bounds.outWidth / sampleSize > 2048 || bounds.outHeight / sampleSize > 2048) {
-            sampleSize *= 2
-        }
-        val options = BitmapFactory.Options().apply { inSampleSize = sampleSize }
-        return contentResolver.openInputStream(uri)?.use {
-            BitmapFactory.decodeStream(it, null, options)
-        }
-    }
+    private fun decodePickedBitmap(uri: Uri) = decodeInspectionImage(contentResolver, uri)
 
     private fun startCameraIfAllowed() {
         if (ContextCompat.checkSelfPermission(this, Manifest.permission.CAMERA) == PackageManager.PERMISSION_GRANTED) {
@@ -937,7 +941,16 @@ class MainActivity : AppCompatActivity() {
                         }
                     }
                 provider.unbindAll()
-                val camera=provider.bindToLifecycle(this, CameraSelector.DEFAULT_BACK_CAMERA, preview, imageAnalyzer)
+                if (cameraPreview.viewPort == null) {
+                    cameraPreview.doOnLayout {
+                        if (cameraSession === session) startCamera()
+                    }
+                    return@addListener
+                }
+                val viewPort = requireNotNull(cameraPreview.viewPort)
+                val group = androidx.camera.core.UseCaseGroup.Builder().setViewPort(viewPort)
+                    .addUseCase(preview).addUseCase(imageAnalyzer).build()
+                val camera = provider.bindToLifecycle(this, CameraSelector.DEFAULT_BACK_CAMERA, group)
                 sensorRealtime=Camera2CameraInfo.from(camera.cameraInfo).getCameraCharacteristic(CameraCharacteristics.SENSOR_INFO_TIMESTAMP_SOURCE)==CameraCharacteristics.SENSOR_INFO_TIMESTAMP_SOURCE_REALTIME
                 tvPreviewEmpty.visibility = View.GONE
             } catch (e: Exception) {
@@ -978,17 +991,16 @@ class MainActivity : AppCompatActivity() {
             val interval=cadence.intervalMs
             val bitmap = imageProxy.toBitmap()
             val degrees = imageProxy.imageInfo.rotationDegrees
-            val rotated = if (degrees != 0) {
-                val matrix = Matrix().apply { postRotate(degrees.toFloat()) }
-                Bitmap.createBitmap(bitmap, 0, 0, bitmap.width, bitmap.height, matrix, true)
-            } else bitmap
+            val rotated = orientedFrame(bitmap, imageProxy.cropRect, degrees)
+            if (rotated !== bitmap) bitmap.recycle()
             val start = System.nanoTime()
             val cells = stationGrid(rotated)
             val calibrated = stationCalibrated
             if (calibrated) prepare(cells, stationCalibration, revision.toLong())
             val present = calibrated && gate.hasPart(cells)
             val (raw, runtime) = if (present) detectPart(rotated, domain) else emptyList<Recognition>() to "Station monitor"
-            val detections = if (present) gate.confirmed(raw) else emptyList()
+            val detections = if (present) gate.confirmed(raw, smoothLive) else emptyList()
+            val provisional = gate.provisional()
             val pending = raw.isNotEmpty() && detections.isEmpty()
             val elapsed = (System.nanoTime() - start) / 1_000_000.0
             runOnUiThread {
@@ -997,12 +1009,13 @@ class MainActivity : AppCompatActivity() {
                         hasInspection = false
                         lastCameraFrame = null
                         lastFrozenDetections = emptyList()
-                        overlayView.setResults(emptyList())
+                        overlayView.setResults(emptyList(), rotated.width, rotated.height, provisional)
                         tvResult.text = if (!present) "Waiting for part" else "Checking candidate"
                         tvResult.setTextColor(Color.rgb(25, 92, 92))
                         tvResultDetail.text = when {
                             !calibrated -> "Clear the station and tap Set empty station."
                             !present -> "Place a part in view. Keep camera and lighting fixed."
+                            provisional.isEmpty() -> "Candidates lie outside the changed station area. Reposition the part or inspect a still."
                             else -> "Waiting for a consistent location and label across three analyzed frames."
                         }
                         tvSeverity.text = "Review priority pending"
@@ -1015,6 +1028,7 @@ class MainActivity : AppCompatActivity() {
                     lastCameraFrame = rotated
                     visibleCapture=if(sensorRealtime && capture in 1..arrival) capture else 0L
                     showDetections(detections, elapsed, runtime, rotated.width, rotated.height)
+                    if (provisional.isNotEmpty()) overlayView.setResults(detections, rotated.width, rotated.height, provisional)
                     if(interval>0) tvMetrics.append(" · Thermal pacing ${interval} ms")
                     if (profile!=null && Build.VERSION.SDK_INT>=29 && overlayView.isHardwareAccelerated) {
                         visibleCapture=capture
@@ -1035,9 +1049,9 @@ class MainActivity : AppCompatActivity() {
             gate.resetTracks()
             runOnUiThread {
                 if (cameraSession !== session || !isCurrentInspection(revision) || isFrozen) return@runOnUiThread
-                invalidateInspection()
+                resetResult("Could not analyze this camera frame.")
                 overlayView.setResults(emptyList())
-                tvResult.text = "Inspection error"
+                tvResult.text = if (e is InsufficientSurfaceDetail) "Reframe the part" else "Inspection error"
                 hasInspection = false
                 lastFrozenDetections = emptyList()
                 lastCameraFrame = null
@@ -1091,8 +1105,8 @@ class MainActivity : AppCompatActivity() {
                 runOnUiThread {
                     if (!isCurrentInspection(revision)) return@runOnUiThread
                     btnInspect.isEnabled = selectedBitmap != null && canInspectPhoto
-                    tvResult.text = "Inspection error"
-                    tvMetrics.text = engineTitle + " · Failed"
+                    tvResult.text = if (e is InsufficientSurfaceDetail) "Reframe the part" else "Inspection error"
+                    tvMetrics.text = engineTitle + " · Unassessed"
                     tvResultDetail.text = e.localizedMessage ?: "Could not analyze this image."
                 }
             }
@@ -1238,8 +1252,10 @@ class MainActivity : AppCompatActivity() {
         }
         isFrozen = !isFrozen
         findViewById<Button>(R.id.btnSetStation).isEnabled = !isFrozen
+        findViewById<View>(R.id.smoothLive).isEnabled = !isFrozen
         if (isFrozen) {
             imagePreview.setImageBitmap(lastCameraFrame)
+            lastCameraFrame?.let { overlayView.setResults(lastFrozenDetections, it.width, it.height) }
             cameraPreview.visibility = View.INVISIBLE
             imagePreview.visibility = View.VISIBLE
             btnFreeze.text = "Resume live camera"

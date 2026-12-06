@@ -19,6 +19,6 @@ class ExampleInstrumentedTest {
     fun useAppContext() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("com.example.edgeinspect", appContext.packageName)
+        assertEquals(appContext.packageName + ".test", InstrumentationRegistry.getInstrumentation().context.packageName)
     }
 }

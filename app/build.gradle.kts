@@ -9,7 +9,8 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.edgeinspect.offline"
+        applicationId = if (providers.gradleProperty("isolatedAudit").isPresent)
+            "com.example.edgeinspect.offline.audit" else "com.example.edgeinspect.offline"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
@@ -40,6 +41,7 @@ dependencies {
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.constraintlayout)
     implementation(libs.androidx.core.ktx)
+    implementation("androidx.exifinterface:exifinterface:1.3.2")
     implementation(libs.material)
 
     // ExecuTorch LLM runtime for the optional on-device Llama 3.2 advisor

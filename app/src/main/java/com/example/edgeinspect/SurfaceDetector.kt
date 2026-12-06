@@ -21,17 +21,23 @@ class SurfaceDetector(context: Context, engine: VisionEngine = VisionEngine.CPU,
     private val session = engine.open(context, "surface.onnx", profile)
     val runtimeDescription get() = "EfficientDet · ${session.engine.title}"
 
-    fun detect(image: Bitmap, domain: String): List<Recognition> {
-        val resized = Bitmap.createScaledBitmap(image, size, size, true)
-        resized.getPixels(pixels, 0, size, 0, 0, size, size)
-        if (resized !== image) resized.recycle()
+    fun detect(image: Bitmap, domain: String, capture: ((String, java.nio.FloatBuffer) -> Unit)? = null): List<Recognition> {
+        val spec = domains.getJSONObject(domain)
+        if (spec.optString("resize") == "area" && minOf(image.width, image.height) >= size) {
+            areaPixels(image, size, pixels)
+        } else {
+            val resized = Bitmap.createScaledBitmap(image, size, size, true)
+            resized.getPixels(pixels, 0, size, 0, 0, size, size)
+            if (resized !== image) resized.recycle()
+        }
+        if (!hasSurfaceDetail(pixels, size)) throw InsufficientSurfaceDetail()
         for ((i, color) in pixels.withIndex()) {
             input.put(i, (color ushr 16 and 255) / 255f)
             input.put(i + pixels.size, (color ushr 8 and 255) / 255f)
             input.put(i + 2 * pixels.size, (color and 255) / 255f)
         }
         input.rewind()
-        val spec = domains.getJSONObject(domain)
+        capture?.invoke("input-nchw", input.duplicate())
         val start = spec.getInt("start")
         val labels = spec.getJSONArray("labels")
         val thresholds = spec.getJSONArray("thresholds")
@@ -39,6 +45,7 @@ class SurfaceDetector(context: Context, engine: VisionEngine = VisionEngine.CPU,
         OnnxTensor.createTensor(env, input, longArrayOf(1, 3, size.toLong(), size.toLong())).use { tensor ->
             session.handle.run(mapOf("image" to tensor)).use { result ->
                 val maps = (result[0] as OnnxTensor).floatBuffer
+                capture?.invoke("output", maps.duplicate())
                 val gate = if (spec.has("review_channel")) {
                     val offset = spec.getInt("review_channel") * grid * grid
                     if (spec.optString("review_reduction") == "top3") {

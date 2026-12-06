@@ -39,7 +39,11 @@ class OverlayView(context: Context, attrs: AttributeSet?) : View(context, attrs)
     private var sourceWidth = 0
     private var sourceHeight = 0
 
-    fun setResults(newResults: List<Recognition>, imageWidth: Int = 0, imageHeight: Int = 0) {
+    private var provisional = emptyList<Recognition>()
+
+    fun setResults(newResults: List<Recognition>, imageWidth: Int = 0, imageHeight: Int = 0,
+                   checking: List<Recognition> = emptyList()) {
+        provisional = checking
         sourceWidth = imageWidth
         sourceHeight = imageHeight
         results = newResults
@@ -55,7 +59,7 @@ class OverlayView(context: Context, attrs: AttributeSet?) : View(context, attrs)
         val dx = (width - w) / 2
         val dy = (height - h) / 2
 
-        for (det in results) {
+        for (det in results + provisional) {
             val color = if (det.classId in classColors.indices) {
                 classColors[det.classId]
             } else {
@@ -74,7 +78,7 @@ class OverlayView(context: Context, attrs: AttributeSet?) : View(context, attrs)
             canvas.drawRect(left, top, right, bottom, boxPaint)
 
             // Draw defect label badge
-            val labelText = det.label.replace('_', ' ')
+            val labelText = (if (det in provisional) "Checking " else "") + det.label.replace('_', ' ')
             val textBounds = Rect()
             textPaint.getTextBounds(labelText, 0, labelText.length, textBounds)
 

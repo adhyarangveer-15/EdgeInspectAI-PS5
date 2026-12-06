@@ -24,7 +24,8 @@
       0.5
     ],
     "review_channel": 33,
-    "review_threshold": 0.5850140452384949
+    "review_threshold": 0.6350140452384949,
+    "resize": "area"
   },
   "packaging": {
     "start": 9,

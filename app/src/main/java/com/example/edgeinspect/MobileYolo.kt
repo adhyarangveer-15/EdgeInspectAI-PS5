@@ -37,8 +37,10 @@ internal class MobileYolo(context: Context, asset: String, private val size: Int
     private val grids: List<Grid>
     init {
         try {
+            require(interpreter.getInputTensor(0).dataType() == org.tensorflow.lite.DataType.FLOAT32)
             require(interpreter.getInputTensor(0).shape().contentEquals(intArrayOf(1, size, size, 3)))
             grids = (0 until interpreter.outputTensorCount).map { index ->
+                require(interpreter.getOutputTensor(index).dataType() == org.tensorflow.lite.DataType.FLOAT32)
                 val shape = interpreter.getOutputTensor(index).shape()
                 require(shape.size == 4 && shape[0] == 1 && shape[1] == shape[2] && shape[3] == 70)
                 Grid(shape[1], floats(shape[1] * shape[2] * 70))
@@ -52,7 +54,7 @@ internal class MobileYolo(context: Context, asset: String, private val size: Int
     private val outputs = grids.indices.associateWith { grids[it].data as Any }
 
     fun detect(pixels: IntArray, labels: List<String>, threshold: Float,
-               left: Int, top: Int, width: Int, height: Int): List<Recognition> {
+               left: Int, top: Int, width: Int, height: Int, capture: ((String, java.nio.FloatBuffer) -> Unit)? = null): List<Recognition> {
         input.rewind()
         for (pixel in pixels) {
             input.putFloat(((pixel shr 16) and 255) / 255f)
@@ -61,6 +63,7 @@ internal class MobileYolo(context: Context, asset: String, private val size: Int
         }
         input.rewind()
         grids.forEach { it.data.rewind() }
+        capture?.invoke("input-nhwc", input.asFloatBuffer())
         interpreter.runForMultipleInputsOutputs(arrayOf(input), outputs)
         val detections = mutableListOf<Recognition>()
         val cutoff = ln(threshold / (1f - threshold))
@@ -68,6 +71,7 @@ internal class MobileYolo(context: Context, asset: String, private val size: Int
             val stride = size.toFloat() / grid
             data.rewind()
             val scores = data.asFloatBuffer()
+            capture?.invoke("grid-$grid", scores.duplicate())
             for (cell in 0 until grid * grid) {
                 val start = cell * 70
                 val label = labels.indices.maxBy { scores[start + 64 + it] }

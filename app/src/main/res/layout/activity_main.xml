@@ -30,6 +30,7 @@
         <com.google.android.material.button.MaterialButton android:id="@+id/btnInspect" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="14dp" android:text="Run inspection" android:textAllCaps="false" android:textSize="16sp" android:textStyle="bold" app:backgroundTint="@color/brand_green" app:cornerRadius="14dp" />
         <com.google.android.material.button.MaterialButton android:id="@+id/btnReference" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Compare with aligned 640 px binary reference" android:textAllCaps="false" android:visibility="gone" />
         <com.google.android.material.button.MaterialButton android:id="@+id/btnDetailed" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="48dp" android:text="Check finer details · 640 px" android:textAllCaps="false" android:visibility="gone" />
+        <CheckBox android:id="@+id/smoothLive" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Confirm live alerts across three frames" android:checked="true" android:visibility="gone" />
         <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnSetStation"
                 android:layout_width="match_parent"
